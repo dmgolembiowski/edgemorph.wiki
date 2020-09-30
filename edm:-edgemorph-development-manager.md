@@ -43,3 +43,8 @@ databases         = {
     }]
 }
 ```
+
+***
+
+* **`edm add`** [ _new_module_`.edgeql` ]
+> _If `new_module` is present on the filesystem and does not conflict with any module names already allocated within `edgemorph.toml`, then its information is written to `edgemorph.toml` and is registered with each of the possible database names._
