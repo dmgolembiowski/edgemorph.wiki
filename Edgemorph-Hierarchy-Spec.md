@@ -1,5 +1,6 @@
 Hierarchy
 =========
+```
 0000000000*: EdgeDB DSN                   [enumerated] ; Warning: Do not exceed 128 EdgeDB DSN connection strings!
 000000000*0: EdgeDB database name         [enumerated]
 00000000*00: Schema name                  [enumerated]
@@ -20,3 +21,4 @@ Hierarchy
              then the implementor *must* partition their project into 2, 3, or 4 projects. Alternatively, the schemas could be refactored
              to equally distribute object hierarchies across multiple different namespaces (either as schemas or modules depending on
              the circumstance).
+```
