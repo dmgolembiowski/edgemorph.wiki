@@ -140,7 +140,7 @@ from app.repositories.edgedb.app import User
 
 
 async def get_guido_users_route(_: Request) -> JSONResponse:
-    statement = select(User.shape(User.id)).filter(User.name.ilke("Guido%"))
+    statement = select(User.shape(User.id)).filter(User.name.ilike("Guido%"))
     async with open_async_session("instance-name") as session:
         result = await session.query(statement)
 
