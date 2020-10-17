@@ -132,10 +132,10 @@ The generated Python code is basically just defining properties and typing them.
 Now let's write in our `./app/web/routes/v1/users.py` a route that will collect the IDs of all users whose names start with `Guido`:
 
 ```python
+from edgemorph import select, open_async_session
 from starlette.requests import Request
 from starlette.responses import JSONResponse
 
-from edgemorph import select, open_async_session
 from app.repositories.edgedb.app import User
 
 
